@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vida Gatuna</title>
+  <link rel="icon" href="media/favicon.png">
+  <link rel="apple-touch-icon" href="media/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="index.html"><img src="media/logo.png" alt="Logo"> Vida Gatuna</a>
+      <a href="index.html">Inicio</a>
+      <a href="cuidados.html">Cuidados</a>
+      <a href="galeria.html">Galería</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <img class="principal" src="media/imagen-1.jpg" alt="Gato jugando">
+    </section>
+
+    <section>
+      <h1>Vida Gatuna</h1>
+      <p>Sitio básico sobre gatos, cuidados, curiosidades, imágenes, audio y video.</p>
+    </section>
+
+    <section>
+      <h2>Curiosidades</h2>
+      <ul>
+        <li>Los gatos necesitan descanso, juego y espacios seguros.</li>
+        <li>El agua limpia y el arenero higiénico ayudan a su bienestar.</li>
+        <li>Los cambios de apetito o conducta deben observarse con atención.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tabla de cuidados</h2>
+      <table>
+        <tr><th>Área</th><th>Cuidado</th><th>Frecuencia</th></tr>
+        <tr><td>Agua</td><td>Cambiar y limpiar el recipiente.</td><td>Diaria</td></tr>
+        <tr><td>Comida</td><td>Dar porciones adecuadas.</td><td>Diaria</td></tr>
+        <tr><td>Arenero</td><td>Retirar residuos.</td><td>Diaria</td></tr>
+        <tr><td>Juego</td><td>Usar juguetes seguros.</td><td>Diaria</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Formulario </h2>
+      <form id="formularioGato">
+        <label>Nombre del gato:<input type="text" id="nombre" required></label>
+        <label>Edad:<input type="number" id="edad" min="0" max="30" required></label>
+        <label>Cuidado principal:
+          <select id="cuidado" required>
+            <option value="">Selecciona</option>
+            <option>Agua</option>
+            <option>Alimentación</option>
+            <option>Arenero</option>
+            <option>Juego</option>
+          </select>
+        </label>
+        <label>Comentario:<textarea id="comentario" rows="3"></textarea></label>
+        <button type="submit">Enviar</button>
+        <p id="resultado"></p>
+      </form>
+    </section>
+
+    <section>
+      <h2>Audio de bienvenida</h2>
+      <audio controls src="media/audio-alumno.wav">Tu navegador no soporta audio.</audio>
+    </section>
+  </main>
+
+  <footer>Vida Gatuna · Proyecto básico</footer>
+</body>
+</html>
